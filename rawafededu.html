@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة روافد إيدو - Rawafed Edu | بوابتك نحو التعلم والمهارات الرقمية</title>
+    
+    <!-- Meta Open Graph لفيسبوك: ضبط مظهر الرابط عند المشاركة أو الإعلان -->
+    <meta property="og:title" content="منصة روافد إيدو | انطلق نحو المستقبل الرقمي واللغوي">
+    <meta property="og:description" content="طور مهاراتك في اللغة الإنجليزية والتقنية الحديثة مع منصة روافد إيدو. احجز مقعدك وتواصل معنا مباشرة عبر واتساب!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+    <meta property="og:url" content="https://wa.link/4onoag">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS (تصميم متجاوب وسريع) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome (أيقونات احترافية) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- خط القاهرة من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        /* تأثير النبض الجذاب لأزرار الواتساب */
+        .pulse-whatsapp {
+            animation: pulse-green 2s infinite;
+        }
+        
+        @keyframes pulse-green {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                transform: scale(1.04);
+                box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+            }
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        /* الزر العائم في زاوية الشاشة */
+        .floating-wa {
+            position: fixed;
+            bottom: 24px;
+            left: 24px;
+            z-index: 9999;
+        }
+    </style>
+
+    <!-- كود Meta Pixel لفيسبوك لتتبع التحويلات (ضع معرف البكسل مكان YOUR_PIXEL_ID) -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      
+      fbq('init', 'YOUR_PIXEL_ID'); // ضع معرف Pixel هنا
+      fbq('track', 'PageView');
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- شريط الإعلان العلوي -->
+    <div class="bg-gradient-to-r from-blue-700 via-indigo-700 to-blue-900 text-white text-xs md:text-sm font-bold py-2.5 px-4 text-center">
+        <div class="max-w-6xl mx-auto flex items-center justify-center gap-2">
+            <span class="bg-yellow-400 text-slate-900 text-xs px-2 py-0.5 rounded font-extrabold animate-pulse">فرصة</span>
+            <span>المقاعد محدودة للدفعة القادمة | تواصل معنا الآن للحصول على استشارة تعليمية مجانية</span>
+        </div>
+    </div>
+
+    <!-- الهيدر / القائمة العلوية -->
+    <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex justify-between items-center">
+            <!-- الشعار -->
+            <div class="flex items-center gap-3">
+                <div class="bg-blue-600 text-white font-black text-2xl w-11 h-11 rounded-xl shadow-md flex items-center justify-center">
+                    ر
+                </div>
+                <div>
+                    <span class="text-xl font-extrabold text-slate-900 block leading-none">روافد إيدو</span>
+                    <span class="text-xs font-semibold text-blue-600 tracking-wider">RAWAFED EDU</span>
+                </div>
+            </div>
+
+            <!-- زر التواصل السريع -->
+            <a href="https://wa.link/4onoag" onclick="trackWhatsAppClick()" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-5 py-2.5 rounded-full text-sm transition duration-300 flex items-center gap-2 shadow-sm hover:shadow-emerald-200">
+                <i class="fab fa-whatsapp text-lg"></i>
+                <span class="hidden sm:inline">تواصل واتساب</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- قسم البطولة (Hero Section) -->
+    <section class="relative bg-gradient-to-b from-slate-900 via-blue-950 to-indigo-950 text-white py-16 md:py-24 px-4 overflow-hidden">
+        <!-- عناصر زخرفية في الخلفية -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="inline-flex items-center gap-2 bg-blue-500/10 border border-blue-400/30 text-blue-300 text-xs md:text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+                <i class="fas fa-graduation-cap text-yellow-400"></i>
+                <span>منصة التعليم المستقبلي والتمكين المهني</span>
+            </div>
+            
+            <h1 class="text-3xl md:text-6xl font-black leading-tight md:leading-tight mb-6 tracking-tight">
+                طور مهاراتك في <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-amber-400">اللغة الإنجليزية</span> و<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-indigo-300">المهارات الرقمية</span>
+            </h1>
+            
+            <p class="text-base md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+                انضم إلى برامج منصة <strong class="text-white">روافد إيدو</strong> المخصصة لبناء قدراتك التطبيقية، وفتح آفاق جديدة للتطور الوظيفي والعمل الحر.
+            </p>
+            
+            <!-- زر التحويل الرئيسي للواتساب -->
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 max-w-md mx-auto">
+                <a href="https://wa.link/4onoag" onclick="trackWhatsAppClick()" target="_blank" class="pulse-whatsapp bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-lg px-8 py-4 rounded-2xl shadow-xl hover:shadow-emerald-500/25 transition duration-300 flex items-center justify-center gap-3 w-full">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                    <span>تواصل معنا الآن عبر واتساب</span>
+                </a>
+            </div>
+            
+            <div class="flex items-center justify-center gap-6 mt-6 text-xs text-slate-400 font-medium">
+                <span class="flex items-center gap-1.5"><i class="fas fa-check-circle text-emerald-400"></i> استجابة فورية</span>
+                <span class="flex items-center gap-1.5"><i class="fas fa-check-circle text-emerald-400"></i> استشارة مجانية</span>
+                <span class="flex items-center gap-1.5"><i class="fas fa-check-circle text-emerald-400"></i> متابعة مباشرة</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم أرقام وإحصائيات تضمن الثقة -->
+    <section class="bg-white border-b border-slate-100 py-8 px-4">
+        <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="p-3">
+                <div class="text-2xl md:text-3xl font-black text-blue-600 mb-1">تطبيق عملي</div>
+                <div class="text-xs md:text-sm text-slate-500 font-semibold">100% تدريب مباشر</div>
+            </div>
+            <div class="p-3">
+                <div class="text-2xl md:text-3xl font-black text-blue-600 mb-1">مناهج الحديثة</div>
+                <div class="text-xs md:text-sm text-slate-500 font-semibold">تتناسب مع سوق العمل</div>
+            </div>
+            <div class="p-3">
+                <div class="text-2xl md:text-3xl font-black text-blue-600 mb-1">مرونة كاملة</div>
+                <div class="text-xs md:text-sm text-slate-500 font-semibold">تعلم أينما كنت</div>
+            </div>
+            <div class="p-3">
+                <div class="text-2xl md:text-3xl font-black text-blue-600 mb-1">دعم مستمر</div>
+                <div class="text-xs md:text-sm text-slate-500 font-semibold">متابعة دقيقة لكل طالب</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات والمجالات التعليمية -->
+    <section class="py-16 md:py-24 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <span class="text-blue-600 text-sm font-bold tracking-wider uppercase bg-blue-50 px-3 py-1 rounded-full">مسارات التميز</span>
+            <h2 class="text-2xl md:text-4xl font-extrabold text-slate-900 mt-3 mb-4">ماذا تقدم لك منصة روافد إيدو؟</h2>
+            <p class="text-slate-600 max-w-2xl mx-auto text-sm md:text-base">نركز على بناء المهارات الأساسية التي يحتاجها كل شخص يسعى للنمو والارتقاء في مساره المهني والأكاديمي.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- كارت 1 -->
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mb-6 text-3xl group-hover:bg-blue-600 group-hover:text-white transition duration-300">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">اللغة الإنجليزية التطبيقية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        تطوير مهارات المحادثة والاستماع والاستخدام المهني اليومي للغة، للخروج من الإطار النظرية إلى الإتقان الفعلي.
+                    </p>
+                </div>
+                <a href="https://wa.link/4onoag" onclick="trackWhatsAppClick()" target="_blank" class="text-blue-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    <span>استفسر عن المسار</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+
+            <!-- كارت 2 -->
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-16 h-16 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center mb-6 text-3xl group-hover:bg-indigo-600 group-hover:text-white transition duration-300">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">المهارات الرقمية والتكنولوجيا</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        تعلم أدوات التقنية الحديثة، إدارة الأنظمة والمحتوى الرقمي، واكتساب المهارات المطلوبة في بيئات العمل الحديثة.
+                    </p>
+                </div>
+                <a href="https://wa.link/4onoag" onclick="trackWhatsAppClick()" target="_blank" class="text-indigo-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    <span>استفسر عن المسار</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+
+            <!-- كارت 3 -->
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center mb-6 text-3xl group-hover:bg-emerald-600 group-hover:text-white transition duration-300">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">التأهيل والتطوير المهني</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        إعدادك لسوق العمل، تحسين سيرتك الذاتية، واكتساب مهارات التواصل التي تجعلك مرشحاً مميزاً للوظائف.
+                    </p>
+                </div>
+                <a href="https://wa.link/4onoag" onclick="trackWhatsAppClick()" target="_blank" class="text-emerald-600 font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                    <span>استفسر عن المسار</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم لماذا نحن / المميزات -->
+    <section class="bg-slate-100 py-16 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-slate-200/60">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <span class="text-xs font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">لماذا منصة روافد إيدو؟</span>
+                        <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mt-3 mb-6">تجربة تعليمية صُممت لتصنع الفارق في مستقبلك</h2>
+                        
+                        <ul class="space-y-4 text-sm md:text-base text-slate-700">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-emerald-500 text-xl mt-0.5"></i>
+                                <span><strong>تركيز على التطبيق:</strong> لا نكتفي بالشرح النظري بل نضمن ممارستك للمهارات بنفسك.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-emerald-500 text-xl mt-0.5"></i>
+                                <span><strong>متابعة فردية:</strong> توجيه مستمر لإجابة استفساراتك وتذليل أي صعوبات أثناء التعلم.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-emerald-500 text-xl mt-0.5"></i>
+                                <span><strong>جدولة مرنة:</strong> برامج تناسب أوقات الطلاب والموظفين دون التعارض مع التزاماتهم.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gradient-to-br from-blue-900 to-indigo-900 text-white rounded-2xl p-8 text-center">
+                        <i class="fas fa-comments text-4xl text-yellow-400 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-3">هل لديك أي سؤال أو استفسار؟</h3>
+                        <p class="text-slate-300 text-sm mb-6 leading-relaxed">فريق الاستشارات التعليمية متواجد الآن للإجابة على جميع تساؤلاتك ومساعدتك في اختيار المسار المناسب.</p>
+                        <a href="https://wa.link/4onoag" onclick="trackWhatsAppClick()" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-6 rounded-xl transition inline-flex items-center gap-2">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                            <span>تحدث مع المستشار التعليمي</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الدعوة الأخيرة لاتخاذ إجراء (Call To Action) -->
+    <section class="py-16 md:py-20 px-4 text-center">
+        <div class="max-w-3xl mx-auto bg-gradient-to-r from-blue-600 to-indigo-700 text-white rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden">
+            <h2 class="text-2xl md:text-4xl font-black mb-4">ابتدئ رحلة تطويرك اليوم!</h2>
+            <p class="text-blue-100 text-sm md:text-base mb-8 max-w-xl mx-auto">
+                لا تدع الفرصة تفوتك، تواصل معنا مباشرة عبر الواتساب واطلع على خطة التسجيل والمواعيد المتاحة.
+            </p>
+            <a href="https://wa.link/4onoag" onclick="trackWhatsAppClick()" target="_blank" class="pulse-whatsapp bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-lg px-9 py-4 rounded-2xl shadow-lg transition inline-flex items-center gap-3">
+                <i class="fab fa-whatsapp text-2xl"></i>
+                <span>انقر هنا للتواصل المباشر عبر الواتساب</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- زر الواتساب العائم (Floating Button) -->
+    <a href="https://wa.link/4onoag" onclick="trackWhatsAppClick()" target="_blank" class="floating-wa pulse-whatsapp bg-emerald-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-emerald-600 transition duration-300">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- الفوتر (ذيل الصفحة) -->
+    <footer class="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="font-semibold text-slate-700 mb-2">منصة روافد إيدو (Rawafed Edu)</p>
+            <p>© 2026 جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- سكريبت التتبع فيسبوك عند الضغط -->
+    <script>
+        function trackWhatsAppClick() {
+            // إرسال حدث التحويل (Lead) إلى Pixel فيسبوك
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Lead');
+            }
+        }
+    </script>
+</body>
+</html>
